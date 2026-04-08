@@ -1,0 +1,12 @@
+export const GAME_DURATION_MS = 30_000;
+export const MAX_OBJECTS_ON_SCREEN = 6;
+export const MIN_SPAWN_INTERVAL_MS = 650;
+export const MAX_SPAWN_INTERVAL_MS = 1_050;
+export const FLOATING_TEXT_DURATION_MS = 650;
+export const OBJECT_SPAWN_PADDING = 14;
+export const MIN_OBJECT_SIZE = 60;
+export const MAX_OBJECT_SIZE = 84;
+export const MIN_OBJECT_SPEED = 180;
+export const MAX_OBJECT_SPEED = 240;
+export const DEFAULT_FIELD_WIDTH = 768;
+export const DEFAULT_FIELD_HEIGHT = 1024;
